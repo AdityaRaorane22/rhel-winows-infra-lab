@@ -1,0 +1,10 @@
+$TTL 86400
+@       IN SOA  ns1.linux.lab. admin.linux.lab. (
+                2026120601 ; serial
+                3600       ; refresh
+                1800       ; retry
+                604800     ; expire
+                86400 )    ; minimum
+        IN NS   ns1.linux.lab.
+
+20      IN PTR  rhel-srv01.linux.lab.

@@ -1,0 +1,1 @@
+/srv/nfs/shared 192.168.50.0/24(rw,sync,root_squash,no_subtree_check)

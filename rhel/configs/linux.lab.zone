@@ -1,0 +1,13 @@
+$TTL 86400
+@       IN SOA  ns1.linux.lab. admin.linux.lab. (
+                2026120601 ; serial
+                3600       ; refresh
+                1800       ; retry
+                604800     ; expire
+                86400 )    ; minimum
+        IN NS   ns1.linux.lab.
+
+ns1         IN A     192.168.50.20
+rhel-srv01  IN A     192.168.50.20
+web         IN CNAME rhel-srv01
+files       IN CNAME rhel-srv01
